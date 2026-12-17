@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6C0D7B7227A1A72E93BA8A3E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F732D739FB28A3BC46AA57F6 /* ContentView.swift */; };
+		9054E81EEC1D3A4882AEF88D /* IngredientAnalyzerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0347EADAD911136B49FCD6EA /* IngredientAnalyzerTests.swift */; };
+		906D9FB66EF071E99D7BB50D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 801B633A2E4A07CD19D13F7B /* Assets.xcassets */; };
+		DDFE88E65322DCC02B41B7CA /* HalalAnalyzerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C3DE4FC401EDCC242EC7619 /* HalalAnalyzerApp.swift */; };
+		E3691E8E45B3D584A8086F52 /* IngredientAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808FD1FA966A0721A8651417 /* IngredientAnalyzer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		813A5FABD32D1403C1AEC815 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2270D591ACC00FBE7672D95F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1E783F803210A278EB0EC2A5;
+			remoteInfo = HalalAnalyzer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0347EADAD911136B49FCD6EA /* IngredientAnalyzerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientAnalyzerTests.swift; sourceTree = "<group>"; };
+		0C3DE4FC401EDCC242EC7619 /* HalalAnalyzerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalalAnalyzerApp.swift; sourceTree = "<group>"; };
+		24A8079F180D158B44A5C326 /* HalalAnalyzer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HalalAnalyzer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		801B633A2E4A07CD19D13F7B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		808FD1FA966A0721A8651417 /* IngredientAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientAnalyzer.swift; sourceTree = "<group>"; };
+		85E3472AC506D2220C1B3165 /* HalalAnalyzerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HalalAnalyzerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F732D739FB28A3BC46AA57F6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		444F007BEB27F6EB21EB9E64 = {
+			isa = PBXGroup;
+			children = (
+				C70ACD9791738D14EB6EDE90 /* App */,
+				D4AD1928C965C5B11B8130AD /* Core */,
+				9F496F0DE4B79B0E45061C07 /* Tests */,
+				F4ADCDF6550CA64D24493A43 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9F496F0DE4B79B0E45061C07 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0347EADAD911136B49FCD6EA /* IngredientAnalyzerTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		C70ACD9791738D14EB6EDE90 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				801B633A2E4A07CD19D13F7B /* Assets.xcassets */,
+				F732D739FB28A3BC46AA57F6 /* ContentView.swift */,
+				0C3DE4FC401EDCC242EC7619 /* HalalAnalyzerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D4AD1928C965C5B11B8130AD /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				808FD1FA966A0721A8651417 /* IngredientAnalyzer.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		F4ADCDF6550CA64D24493A43 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24A8079F180D158B44A5C326 /* HalalAnalyzer.app */,
+				85E3472AC506D2220C1B3165 /* HalalAnalyzerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1E783F803210A278EB0EC2A5 /* HalalAnalyzer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D7B19685AA9DA638F59766F /* Build configuration list for PBXNativeTarget "HalalAnalyzer" */;
+			buildPhases = (
+				955797B7F0E0332DF10347ED /* Sources */,
+				79E36853F5A281B709CA9A7E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HalalAnalyzer;
+			packageProductDependencies = (
+			);
+			productName = HalalAnalyzer;
+			productReference = 24A8079F180D158B44A5C326 /* HalalAnalyzer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D4E95F99E32BD355DFB7F839 /* HalalAnalyzerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF1A363E653208607ED9CFD9 /* Build configuration list for PBXNativeTarget "HalalAnalyzerTests" */;
+			buildPhases = (
+				F98BB37DCEAFB987B13DF2B2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C879DF95D85EEBC55D4F2267 /* PBXTargetDependency */,
+			);
+			name = HalalAnalyzerTests;
+			packageProductDependencies = (
+			);
+			productName = HalalAnalyzerTests;
+			productReference = 85E3472AC506D2220C1B3165 /* HalalAnalyzerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2270D591ACC00FBE7672D95F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1E783F803210A278EB0EC2A5 = {
+						ProvisioningStyle = Automatic;
+					};
+					D4E95F99E32BD355DFB7F839 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 53444058043E3CA16AF243E9 /* Build configuration list for PBXProject "HalalAnalyzer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 444F007BEB27F6EB21EB9E64;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F4ADCDF6550CA64D24493A43 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1E783F803210A278EB0EC2A5 /* HalalAnalyzer */,
+				D4E95F99E32BD355DFB7F839 /* HalalAnalyzerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		79E36853F5A281B709CA9A7E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				906D9FB66EF071E99D7BB50D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		955797B7F0E0332DF10347ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C0D7B7227A1A72E93BA8A3E /* ContentView.swift in Sources */,
+				DDFE88E65322DCC02B41B7CA /* HalalAnalyzerApp.swift in Sources */,
+				E3691E8E45B3D584A8086F52 /* IngredientAnalyzer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F98BB37DCEAFB987B13DF2B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9054E81EEC1D3A4882AEF88D /* IngredientAnalyzerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C879DF95D85EEBC55D4F2267 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1E783F803210A278EB0EC2A5 /* HalalAnalyzer */;
+			targetProxy = 813A5FABD32D1403C1AEC815 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3096D12FCFB074D2851E66AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8327F055A1F5B860C797B729 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.halal-analyzer.tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HalalAnalyzer.app/HalalAnalyzer";
+			};
+			name = Release;
+		};
+		9A0D4BC14C062B8B03E9CAE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Halal Analyzer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.halal-analyzer";
+				PRODUCT_MODULE_NAME = IngredientScreening;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E46E9A1F556806C4450A2B27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		EC79039214A7BAEC2CFD4DD8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Halal Analyzer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.halal-analyzer";
+				PRODUCT_MODULE_NAME = IngredientScreening;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F93093BCEAEB279BF9B39546 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.halal-analyzer.tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HalalAnalyzer.app/HalalAnalyzer";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		53444058043E3CA16AF243E9 /* Build configuration list for PBXProject "HalalAnalyzer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3096D12FCFB074D2851E66AA /* Debug */,
+				E46E9A1F556806C4450A2B27 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6D7B19685AA9DA638F59766F /* Build configuration list for PBXNativeTarget "HalalAnalyzer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A0D4BC14C062B8B03E9CAE4 /* Debug */,
+				EC79039214A7BAEC2CFD4DD8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF1A363E653208607ED9CFD9 /* Build configuration list for PBXNativeTarget "HalalAnalyzerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F93093BCEAEB279BF9B39546 /* Debug */,
+				8327F055A1F5B860C797B729 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2270D591ACC00FBE7672D95F /* Project object */;
+}
