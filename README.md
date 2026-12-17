@@ -1,19 +1,29 @@
 # Halal Analyzer
 
-Paste an ingredient list into this SwiftUI app for iPhone and iPad and tap **Analyze**. You can also tap a sample to see the matching terms and the reason each one appears. **Clear** resets the field and the result.
+Paste an ingredient list into this SwiftUI app for iPhone and iPad and tap **Analyze**. Each match comes with a reason. The app keeps the text in memory and uses no account, network or external database.
+
+Try `gelatin, gelatine, E-471`. You get **Needs Review** with two matches. The [local rules](Core/IngredientAnalyzer.swift) group both spellings of gelatin together. The [tests](Tests/IngredientAnalyzerTests.swift) show why `E-471` matches and `E4710` does not.
 
 Original app by GitHub user `swonyu`.
 
 ## How it works
 
-The [local rules](Core/IngredientAnalyzer.swift) check seven groups of English terms, including additive codes E120 and E471. They ignore case and punctuation, count each group once and show all matches. Changing the text hides the previous result until you run the check again.
+The matcher treats spaces and punctuation as separators and ignores case and accents. It checks seven groups of English terms and additive codes. Each group appears once, even if several words match.
 
-Try `gelatin, E-471` to see two ingredients that need a source check. Try `chamomile` to see how the matcher treats a word containing `ham`.
+1. Tap the sample **Ethanol, vanilla extract, color E120**. The heading reads **Flagged terms found**. All three matches stay visible, including the two marked for review in the rules.
+2. Remove `Ethanol,` from the field. The [view](App/ContentView.swift) hides the result while the text differs from the last input. Tap **Analyze** again to see **Needs Review** and the two remaining matches.
+3. Replace the text with `chamomile` and tap **Analyze**. The result reads **No listed terms matched** because `ham` is part of a longer word. **Clear** resets the field and result.
 
-This is a limited keyword screen. It can miss spelling variants, languages and ingredients outside the list. It can also flag a phrase such as “alcohol free” because the rules do not interpret negation. A match alone cannot establish a product’s composition or processing method. Check the packaging, manufacturer and certification before relying on a result.
+The rules can miss other spellings and languages. They also flag `alcohol free` because they do not interpret negation. These results describe words on a label. They cannot establish composition, processing method or certification.
 
 ## Run locally
 
-Open [HalalAnalyzer.xcodeproj](HalalAnalyzer.xcodeproj) in Xcode and choose the `HalalAnalyzer` scheme and an iOS 26.5 or newer simulator. For a device build, select your own team and a unique bundle identifier. The project is included. To regenerate it, run `xcodegen generate` in this directory.
+Open [HalalAnalyzer.xcodeproj](HalalAnalyzer.xcodeproj) in Xcode. Select the `HalalAnalyzer` scheme, choose an iOS 26.5 or newer simulator and press **Run**. For a device build, use your own team and a unique bundle identifier. The project is included. Run `xcodegen generate` only to regenerate it from [project.yml](project.yml).
 
-Run `swift test` here on macOS to check the rule engine with synthetic ingredient lists. The app keeps text in memory and uses no network, account or external database.
+If you only want to check the rules, run this from the repository root with Swift 6 on macOS 14 or later.
+
+```sh
+swift test
+```
+
+Expect the sample, word boundary, duplicate and empty input tests to pass. The [Swift package](Package.swift) builds the matcher by itself. If you see no app scheme, open the Xcode project instead of the package.
